@@ -12,7 +12,8 @@ https://keng079s.github.io/keng-tools-public/
 - `tools/hotpepper-post-manager.html`: Hot Pepper 投稿PDCA
 - `tools/iphone-storage-organizer.html`: iPhoneストレージ整理ナビ
 - `tools/ark-commission-calculator.html`: ARK歩合計算機
-- `portfolio.html`: ポートフォリオ
+- [営業用ポートフォリオ（golden-light）](https://keng-portfolio-71s.pages.dev/?v=golden-light)
+- `portfolio.html`: 旧仮置きページ（営業用リンク先には使用しない）
 
 ## iPhone整理ナビ
 
